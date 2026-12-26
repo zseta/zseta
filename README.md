@@ -1,6 +1,6 @@
 ### Hi, I'm Attila 👋
 
-I'm a Developer Advocate at [ScyllaDB](https://www.scylladb.com), where I teach developers to build AI infrastructure: NoSQL data modeling, vector search, real-time ML and agent memory. You'll find me in talks, workshops, articles and videos.
+I'm a Developer Advocate at [ScyllaDB](https://www.scylladb.com), where I teach developers to build AI infrastructure: NoSQL data modeling, vector search, real-time ML and agent memory. You'll find me in talks, workshops, articles and videos ([see portfolio](https://attilatoth.dev/portfolio/?ref=github)).
 
 Before DevRel, I worked as a software engineer. I'm interested in data, databases and building useful (or just fun) products.
 
@@ -15,4 +15,4 @@ Before DevRel, I worked as a software engineer. I'm interested in data, database
 - [Stockholm MLOps Meetup #43: Real-time game backends at global scale](https://attilatoth.dev/speaking/stockholm-mlops-2026/)
 <!-- BLOG-POST-LIST:END -->
 
-More on [attilatoth.dev](https://attilatoth.dev/portfolio/?ref=github) · [Speaker](https://attilatoth.dev/speaker/?ref=github) · [LinkedIn](https://www.linkedin.com/in/attilapm/)
+More on [attilatoth.dev](https://attilatoth.dev/?ref=github) · [Speaker](https://attilatoth.dev/speaker/?ref=github) · [LinkedIn](https://www.linkedin.com/in/attilapm/)
