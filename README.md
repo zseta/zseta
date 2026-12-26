@@ -8,6 +8,11 @@ Before DevRel, I worked as a software engineer. I'm interested in data, database
 
 #### Latest posts and talks
 <!-- BLOG-POST-LIST:START -->
+- [The stack I use to deploy my personal apps](https://attilatoth.dev/posts/vibe-coded-apps-stack/)
+- [How to keep your coding agent running at night](https://attilatoth.dev/posts/keep-coding-agent-running-at-night/)
+- [New agent skill: /teach-me](https://attilatoth.dev/posts/ai-teaches-me-during-cardio/)
+- [ScyllaDB University LIVE Q4 2026](https://attilatoth.dev/speaking/scylladb-university-live-2026-q4/)
+- [Stockholm MLOps Meetup #43: Real-time game backends at global scale](https://attilatoth.dev/speaking/stockholm-mlops-2026/)
 <!-- BLOG-POST-LIST:END -->
 
 More on [attilatoth.dev](https://attilatoth.dev/portfolio/?ref=github) · [Talks](https://attilatoth.dev/speaker/?ref=github) · [LinkedIn](https://www.linkedin.com/in/attilapm/) · [dev.to](https://dev.to/attilatothdev)
