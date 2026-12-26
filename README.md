@@ -6,6 +6,8 @@ Before DevRel, I worked as a software engineer. I'm interested in data, database
 
 📬 **I have a [newsletter](https://attilatoth.dev/newsletter/?ref=github).** A short email when I publish a new post, talk or video. At most once a week.
 
+🎤 **Organizing an event?** See the [talks I give](https://attilatoth.dev/speaker/?ref=github).
+
 #### Latest posts and talks
 <!-- BLOG-POST-LIST:START -->
 - [The stack I use to deploy my personal apps](https://attilatoth.dev/posts/vibe-coded-apps-stack/)
@@ -15,4 +17,4 @@ Before DevRel, I worked as a software engineer. I'm interested in data, database
 - [Stockholm MLOps Meetup #43: Real-time game backends at global scale](https://attilatoth.dev/speaking/stockholm-mlops-2026/)
 <!-- BLOG-POST-LIST:END -->
 
-More on [attilatoth.dev](https://attilatoth.dev/portfolio/?ref=github) · [Talks](https://attilatoth.dev/speaker/?ref=github) · [LinkedIn](https://www.linkedin.com/in/attilapm/) · [dev.to](https://dev.to/attilatothdev)
+More on [attilatoth.dev](https://attilatoth.dev/portfolio/?ref=github) · [LinkedIn](https://www.linkedin.com/in/attilapm/) · [dev.to](https://dev.to/attilatothdev)
